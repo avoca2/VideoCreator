@@ -1,14 +1,10 @@
 {
-    
+    "unsplash_api_key": "_hgpVmACPrq8qnkVRdiIuDBLME-SGCvncEKkxLlcAX8",
     "output_folder": "output",
     "temp_folder": "temp",
     "image_duration": 2,
     "video_resolution": [1080, 1920],
     "image_quality": "high",
     "transition_duration": 1,
-    "keep_temp_files": false,
-    "api_url": "https://api.pexels.com/videos/search",
-    "api_key": "pl2zWLmblA9ugNwDhLlsWh1lXhskrwk"
-     
-
+    "keep_temp_files": false
 }

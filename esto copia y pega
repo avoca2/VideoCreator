@@ -1,0 +1,3 @@
+cd ~/Script-to-Video
+source venv/bin/activate
+python3 crear_video.py
